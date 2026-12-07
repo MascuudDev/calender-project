@@ -1,0 +1,76 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: 'Arial, Helvetica, sans-serif';
+    box-sizing: border-box;
+}
+
+
+.main{
+    width: 100%;
+    height: 100vh;
+    background:linear-gradient(45deg,#1d0000 ,#20205b);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+}
+
+
+.calender{
+    width: 300px;
+    height: 250px;
+    background: #fff;
+    display: flex;
+    align-items: center;
+    border-radius: 10px;
+
+}
+
+.bidix , .midig{
+    /* width: 50%; */
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    font-size: 24px;
+}
+
+
+.midig{
+    width: 42%;
+    background-color: #f4351e;
+    color: #fff;
+     border-top-right-radius: 10px;
+    border-bottom-right-radius:10px ;
+   
+}
+
+.bidix{
+    width: 58%;
+
+}
+
+#date{
+    font-size: 100px;
+    color: blue;
+    line-height: 9p0x;
+}
+
+#day{
+    font-size: 40px;
+    color: blue;
+   
+}
+
+#month{
+    font-size: 30px;
+    line-height: 100px;
+}
+
+#year{
+    font-size: 50px;
+}
+
+
